@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Camera and Microphone Permissions -->
+    <meta http-equiv="Permissions-Policy" content="camera=self, microphone=self, geolocation=, interest-cohort=()">
+    <meta name="permissions-policy" content="camera=self, microphone=self">
+    
+    <!-- Security for Media Access -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' ws: wss: http://localhost:8000 http://localhost:5000;">
+    
+    <!-- Enable Media Features -->
+    <meta name="media-feature" content="camera, microphone">
+    
+    <title>Virtual Classroom System</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
